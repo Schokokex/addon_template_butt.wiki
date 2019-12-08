@@ -1,0 +1,1 @@
+git clone ssh://git@github.com/Jochnickel/addon_template_butt.git
