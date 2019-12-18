@@ -1,0 +1,1 @@
+https://github.com/SteamDatabase/GameTracking-Dota2Test/tree/master/game/dota/pak01_dir/resource
