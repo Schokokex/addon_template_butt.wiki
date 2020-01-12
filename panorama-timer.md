@@ -1,1 +1,1 @@
-https://print.uni-ulm.de/app
+https://github.com/ynohtna92/CustomTimer
