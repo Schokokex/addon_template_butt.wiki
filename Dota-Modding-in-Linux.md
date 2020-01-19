@@ -1,4 +1,5 @@
-```sudo apt install steamcmd
+```
+sudo apt install steamcmd
 steamcmd
 login 
 force_install_dir ~/.steam/steam/
