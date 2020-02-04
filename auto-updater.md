@@ -16,6 +16,7 @@ wsl cp "/mnt/c/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota/
 wsl cp "/mnt/c/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota/scripts/npc/npc_units.txt" "./addon_template_butt_nerd/game/dota_addons/addon_template_butt/scripts/npc/units.txt"
 wsl wget https://raw.githubusercontent.com/SteamDatabase/GameTracking-Dota2/master/game/dota/pak01_dir/scripts/npc/items.txt -O "./addon_template_butt_nerd/game/dota_addons/addon_template_butt/scripts/npc/items.txt"
 wsl wget https://raw.githubusercontent.com/SteamDatabase/GameTracking-Dota2/master/game/dota/pak01_dir/scripts/npc/neutral_items.txt -O "./addon_template_butt_nerd/game/dota_addons/addon_template_butt/scripts/npc/neutral_items.txt"
+wsl wget https://raw.githubusercontent.com/SteamDatabase/GameTracking-Dota2/master/game/dota/pak01_dir/scripts/npc/activelist.txt -O "./addon_template_butt_nerd/game/dota_addons/addon_template_butt/scripts/npc/herolist.txt"
 
 wsl cd addon_template_butt_nerd; git add .; git commit -m "Auto-Updated files from https://github.com/SteamDatabase/GameTracking-Dota2"; git push
 
