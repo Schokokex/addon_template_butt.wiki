@@ -1,1 +1,0 @@
-https://www4c.wolframalpha.com/Calculate/MSP/MSP341023f35fgg6f87gec70000661660f75b0ib02b?MSPStoreType=image/gif&s=34
