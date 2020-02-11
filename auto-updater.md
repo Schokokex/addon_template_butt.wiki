@@ -29,9 +29,9 @@ wsl mkdir -p "addon_template_butt/content/dota_addons/addon_template_butt/sounds
 wsl mkdir -p "addon_template_butt/content/dota_addons/addon_template_butt/soundevents"
 
 echo COPY MASTER FILES
-wsl cp -r ./addon_template_butt_nerd/content/dota_addons/addon_template_butt/maps  ./addon_template_butt/content/dota_addons/addon_template_butt/maps
-wsl cp -r ./addon_template_butt_nerd/content/dota_addons/addon_template_butt/sounds  ./addon_template_butt/content/dota_addons/addon_template_butt/sounds
-wsl cp -r ./addon_template_butt_nerd/content/dota_addons/addon_template_butt/soundevents  ./addon_template_butt/content/dota_addons/addon_template_butt/soundevents
+wsl cp -r ./addon_template_butt_nerd/content/dota_addons/addon_template_butt/maps/*  ./addon_template_butt/content/dota_addons/addon_template_butt/maps
+wsl cp -r ./addon_template_butt_nerd/content/dota_addons/addon_template_butt/sounds/*  ./addon_template_butt/content/dota_addons/addon_template_butt/sounds
+wsl cp -r ./addon_template_butt_nerd/content/dota_addons/addon_template_butt/soundevents/*  ./addon_template_butt/content/dota_addons/addon_template_butt/soundevents
 wsl cp -r ./addon_template_butt_nerd/game  ./addon_template_butt/game
 
 echo UPLOAD MASTER
