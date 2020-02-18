@@ -1,8 +1,10 @@
 ```lua
 -- This file uses "Class = require 'Class'" notation. You can change by making Class not local here.
 
+local HELP = "Usage: myClass = Class { [abstract = false], [final = false], [extends = nil], [statics = {}], [con = foo]}"
+
 local function Class(o)
-	if "table"~=type(o) then error("Usage: myClass = Class {}", 2) end
+	if "table"~=type(o) then error(HELP, 2) end
 	
 	local final = o.final or o.f or false
 	local abstract = o.abstract or o.a or false
